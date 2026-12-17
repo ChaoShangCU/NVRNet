@@ -9,6 +9,7 @@ inference/example/output/
 *.pth
 *.ckpt
 *.npz
+!figures/assets/**/*.npz
 *.npy
 *.h5
 *.tar

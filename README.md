@@ -20,7 +20,8 @@ models/       denoiser core (denoiser.py), uncertainty adapters (adapters.py), a
 training/     training / evaluation scripts; configs/ = hyper-parameters of every released network (YAML)
 inference/    infer_trace.py (one trace -> denoised trace, n, |A∥|, T2*), run_experiments.py (pipeline over the 8 NVs),
               example/ (10 raw sweeps of NV 1 and its reference fit)
-figures/      one script per paper figure (fig02 … fig15), the reference refits (fit_ref_t2.py, refit3.py)
+figures/      one script per paper figure (fig02 … fig15), the reference refits (fit_ref_t2.py, refit3.py),
+              assets/fig04/ (rendered geometry and example trace of the Fig. 4 schematic)
 scripts/      download_weights.sh, download_data.sh; maintainer scripts that build the release / Zenodo files
 config/       paths.yaml (where data, weights and outputs live) and the shared command-line helpers
 ```
@@ -85,6 +86,7 @@ python figures/fig10_aux_exp.py            # -> figures/out/auxiresexp_v3.{png,p
 | Figure | Script | Needs |
 |---|---|---|
 | Fig. 2 (PCA, noise statistics) | `figures/fig02_pca.py` | experiment, dataset `data_v2_5k` |
+| Fig. 4 (adapter schematic) | `figures/fig04_adapters.py` | nothing (assets in `figures/assets/fig04/`) |
 | Fig. 5 (experimental denoising) | `figures/fig05_denoising_exp.py` | experiment, weights (GPU recommended) |
 | Fig. 7 (hyperfine prediction, simulated test sets) | `figures/fig07_hf_sim.py` | results (`eval/predictor_b50_ft`) |
 | Fig. 8 (hyperfine prediction on NV 1–3) + Tables II, S | `figures/fig08_hf_exp.py` | experiment, results, weights |
@@ -95,6 +97,12 @@ python figures/fig10_aux_exp.py            # -> figures/out/auxiresexp_v3.{png,p
 | refit3 (uniform BIC refit of NV 1–3) | `figures/refit3.py` | experiment |
 
 Every script states its figure number in its header. Figures and tables go to `figures/out/`.
+
+Fig. 4 draws its labels and data thumbnails over a Blender render of the 3-D geometry, which is shipped as an image
+(`figures/assets/fig04/adapters_v2_raw.png`, with its pixel anchors and legend icons); the Blender scene itself is not
+part of this repository. The thumbnail trace (`figures/assets/fig04/trace.npz`) can be recomputed from the experiment
+data and the released weights with `python figures/fig04_export_trace.py`. Fig. 4 uses Liberation Sans (Arial metrics,
+in most Linux distributions); the other figures use Arial if `fonts:` in `config/paths.yaml` points to it.
 
 The `results` download holds the intermediate files that the figures read. Each one can be recomputed:
 
