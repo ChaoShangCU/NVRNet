@@ -1,0 +1,3 @@
+# Free-f0 refit of the eight 2.23 GHz experiments (n13C = 0..2, BIC)
+max_c13: 2
+fix_f0: []

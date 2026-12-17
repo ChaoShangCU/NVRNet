@@ -1,0 +1,11 @@
+# Where NVRNet looks for data, weights and outputs.
+# Relative paths are resolved against the repository root. To use another layout, copy this file and point
+# the environment variable NVRNET_PATHS at the copy, or edit it in place.
+
+data: data                                  # simulated datasets (Zenodo): data/<dataset>/{train,test}_*.npz + meta.json
+experiment_raw: data/experiment/raw         # raw single sweeps, one folder per experiment: <experiment>/<f>GHz_NNN Ramsey*.dat
+experiment_refs: data/experiment/refs       # reference fits: refs/{train,test}/<experiment>/ramsey_pl_fit_curve_constrained*.txt
+weights: weights                            # network weights (GitHub Release, scripts/download_weights.sh)
+results: results                            # intermediate outputs: pipeline runs, evaluations, refits (Zenodo or recomputed)
+figures_out: figures/out                    # rendered figures and tables
+fonts: ""                                   # optional folder with arial.ttf / arialbd.ttf; empty = matplotlib default fonts

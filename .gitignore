@@ -1,0 +1,32 @@
+# --- large files: never in git (weights -> GitHub Release, data / results -> Zenodo) ---
+weights/
+data/
+results/
+checkpoints/
+figures/out/
+inference/example/output/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.h5
+*.tar
+*.tar.gz
+*.zip
+# --- python / tooling ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+.env
+# --- logs and editor / OS files ---
+*.log
+*.out
+nohup.out
+.DS_Store
+*:Zone.Identifier
+.vscode/
+.idea/
+.claude/

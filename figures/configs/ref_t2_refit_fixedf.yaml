@@ -1,0 +1,4 @@
+# Refit with the triplet centre f0 fixed at the FFT centre of each reference (MHz); 11_40 has no clear centre (free)
+max_c13: 2
+fix_f0: [2.23303GHz_Ramsey12_38=4.8, 2.23453GHz_Ramsey17_23=3.9, 2.23468GHz_Ramsey17_09=5.0, 2.23500GHz_Ramsey12_54=4.0,
+         2.23500GHz_Ramsey17_09=4.1, 2.23505GHz_Ramsey23_49=5.0, 2.23506GHz_Ramsey01_59=5.5]

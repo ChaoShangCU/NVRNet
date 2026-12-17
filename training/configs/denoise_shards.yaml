@@ -1,0 +1,9 @@
+# Adds the 'denoised' field (random-K core output for a K-sweep average, K log-uniform in [5, 50]) to every shard of
+# data_v2_5k_fix; used by the *_ft fine-tuning runs. Run once per dataset (also data_v2_test_highn_b50 with seed 31).
+data: data_v2_5k_fix
+core_ckpt: core                 # released weight name (config/paths.py) or a .pt file / checkpoint directory
+k_min: 5.0
+k_max: 50.0
+pl_range: [77.077858, 98.784293]
+batch: 8192
+seed: 0

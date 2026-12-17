@@ -1,0 +1,27 @@
+# Main simulated set: core / aux pretraining, predictor stages 1-2, adapter regularisation, Fig. 2 (5000 train + 450 test configurations).
+# Generated with a_label_min = 90 kHz; relabel to the 50 kHz band with simulation/relabel_band.py before predictor training.
+out: data_v2_5k
+noise_model: simulation/noise_model.json
+n_configs: 5450
+n_test: 450
+draws: 300
+noise_per_clean: 3
+configs_per_shard: 25
+seed: 0
+abundance: 0.011
+r_max: 8.0
+a_label_min: 90.0
+a_band_max: 3000.0
+min_labels: 1
+max_labels: 10
+allow_first_shell: false
+f_range: [4.0, 6.0]
+delta_c_range: [-1.0, 1.0]
+t2_range: [0.5, 10.0]
+pl_range: [70.0, 87.0]
+rabi: 3.57
+t_pulse: 70.0
+a_n: 2.14
+max_seconds: 0
+coupling_mode: lattice
+a_n_range: null

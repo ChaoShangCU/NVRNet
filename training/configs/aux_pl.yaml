@@ -1,0 +1,13 @@
+# Auxiliary encoder 'pl', stage 1: clean traces of data_v2_5k (released: aux_pl.pt, best epoch 18; used for Fig. 9)
+task: pl
+data: data_v2_5k
+ckpt: checkpoints/aux_pl
+batch: 4096
+epochs: 200
+lr: 0.001
+clip: 1.0
+wd: 0.0001
+lr_patience: 3
+es_patience: 10
+val_frac: 0.1
+seed: 42

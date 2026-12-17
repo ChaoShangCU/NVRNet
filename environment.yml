@@ -1,0 +1,18 @@
+# conda env create -f environment.yml && conda activate nvrnet
+# PyTorch comes from PyPI (pip section). The default Linux wheel bundles CUDA and also runs on the CPU when no GPU is
+# present. For a CPU-only install (smaller download), replace the torch line by:
+#   --extra-index-url https://download.pytorch.org/whl/cpu
+#   torch==2.14.1
+name: nvrnet
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=1.26.4
+  - scipy=1.17.1
+  - matplotlib=3.11.2
+  - scikit-learn=1.9.1
+  - pyyaml=6.0.3
+  - pip
+  - pip:
+      - torch==2.14.1

@@ -1,0 +1,16 @@
+# Auxiliary encoder 't2', stage 2: fine-tuned on data_v2_5k_fix, every batch half clean / half denoised
+# (needs the 'denoised' field: denoise_shards.yaml). Released: aux_t2_ft.pt, best epoch 11; used by the pipeline.
+task: t2
+data: data_v2_5k_fix
+ckpt: checkpoints/aux_t2_ft
+init: checkpoints/aux_t2/best.pt
+mix_denoised: true
+batch: 4096
+epochs: 200
+lr: 7.5e-05
+clip: 1.0
+wd: 0.0001
+lr_patience: 2
+es_patience: 5
+val_frac: 0.1
+seed: 42

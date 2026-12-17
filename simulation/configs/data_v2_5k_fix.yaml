@@ -1,0 +1,27 @@
+# Fine-tuning set (n = 0 configurations allowed, per-trace A_N jitter); test split = main test set of Fig. 7 rows n = 0-3.
+# Generated at 90 kHz, relabelled in place to 50 kHz (relabel_band.py); then training/denoise_shards.py adds "denoised".
+out: data_v2_5k_fix
+noise_model: simulation/noise_model.json
+n_configs: 5450
+n_test: 450
+draws: 300
+noise_per_clean: 3
+configs_per_shard: 25
+seed: 0
+abundance: 0.011
+r_max: 8.0
+a_label_min: 90.0
+a_band_max: 3000.0
+min_labels: 0
+max_labels: 10
+allow_first_shell: false
+coupling_mode: lattice
+f_range: [4.0, 6.0]
+delta_c_range: [-1.0, 1.0]
+t2_range: [0.5, 10.0]
+pl_range: [70.0, 87.0]
+rabi: 3.57
+t_pulse: 70.0
+a_n: 2.14
+a_n_range: [2.12, 2.22]
+max_seconds: 0

@@ -1,0 +1,71 @@
+{
+ "b0": 122.84833615260986,
+ "b1": -2.740878061775124,
+ "b2": 0.0157587416789238,
+ "sigma_dc": 3.9480004710210355,
+ "n_traces": 1267,
+ "pl_range": [
+  77.077858,
+  98.784293
+ ],
+ "white_sigma_median": 3.695022399677178,
+ "per_nv": {
+  "2.23303GHz_Ramsey12_38": {
+   "n_traces": 201,
+   "sigma_dc": 5.926872198499947,
+   "clean_mean": 91.45966062,
+   "clean_min": 85.562689,
+   "clean_max": 94.422775
+  },
+  "2.23453GHz_Ramsey17_23": {
+   "n_traces": 101,
+   "sigma_dc": 3.433363143760608,
+   "clean_mean": 86.47100285500001,
+   "clean_min": 79.34177,
+   "clean_max": 92.135757
+  },
+  "2.23462GHz_Ramsey11_40": {
+   "n_traces": 201,
+   "sigma_dc": 3.420148611027921,
+   "clean_mean": 87.10365247999998,
+   "clean_min": 82.627905,
+   "clean_max": 92.325671
+  },
+  "2.23468GHz_Ramsey17_09": {
+   "n_traces": 201,
+   "sigma_dc": 3.639537460273101,
+   "clean_mean": 87.63681359499998,
+   "clean_min": 77.959365,
+   "clean_max": 93.702463
+  },
+  "2.23500GHz_Ramsey12_54": {
+   "n_traces": 60,
+   "sigma_dc": 3.247978109320786,
+   "clean_mean": 89.973787625,
+   "clean_min": 82.851253,
+   "clean_max": 97.165463
+  },
+  "2.23500GHz_Ramsey17_09": {
+   "n_traces": 201,
+   "sigma_dc": 3.525593494530547,
+   "clean_mean": 87.66453519500001,
+   "clean_min": 80.411447,
+   "clean_max": 98.784293
+  },
+  "2.23505GHz_Ramsey23_49": {
+   "n_traces": 201,
+   "sigma_dc": 3.1942066912120963,
+   "clean_mean": 86.19630895000002,
+   "clean_min": 77.077858,
+   "clean_max": 90.672506
+  },
+  "2.23506GHz_Ramsey01_59": {
+   "n_traces": 101,
+   "sigma_dc": 3.72595219368979,
+   "clean_mean": 89.57916815,
+   "clean_min": 80.734548,
+   "clean_max": 97.996304
+  }
+ },
+ "note": "sigma(y)=b0+b1*y+b2*y^2 in PL(%); fit on tau=0..9950 ns; per-trace mean removed before fitting sigma"
+}

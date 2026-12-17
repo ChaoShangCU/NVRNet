@@ -1,0 +1,24 @@
+# Count-balancing set (>= 4 labelled 13C), predictor stage 2. Generated at 90 kHz; relabel with relabel_band.py.
+out: data_v2_train_highn
+noise_model: simulation/noise_model.json
+n_configs: 1500
+n_test: 0
+draws: 300
+noise_per_clean: 3
+configs_per_shard: 25
+seed: 11
+abundance: 0.011
+r_max: 8.0
+a_label_min: 90.0
+a_band_max: 3000.0
+min_labels: 4
+max_labels: 10
+allow_first_shell: false
+f_range: [4.0, 6.0]
+delta_c_range: [-1.0, 1.0]
+t2_range: [0.5, 10.0]
+pl_range: [70.0, 87.0]
+rabi: 3.57
+t_pulse: 70.0
+a_n: 2.14
+max_seconds: 0

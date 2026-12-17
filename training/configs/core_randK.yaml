@@ -1,0 +1,16 @@
+# Denoiser core, pretrained on simulated traces with random K-sweep noise (released: denoiser_core_randK.pt, best epoch 196)
+data: data_v2_5k
+ckpt: checkpoints/core_randK
+k_min: 1.0
+k_max: 200.0
+val_k: [1, 5, 10, 50, 200]
+draws: 3
+pl_range: [77.077858, 98.784293]
+batch: 8192
+epochs: 500
+lr: 0.0005
+lambda_stft: 0.5
+lr_patience: 5
+es_patience: 10
+val_frac: 0.1
+seed: 42
