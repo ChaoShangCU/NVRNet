@@ -36,7 +36,7 @@ ap.add_argument("--eval-high", default=str(EV / "eval_test_highn_b50"),
 ap.add_argument("--high-from", type=int, default=4)
 ap.add_argument("--max-count", type=int, default=9)
 ap.add_argument("--row-label", default="configs", choices=["traces", "configs"], help="count printed right of each row of (a)")
-ap.add_argument("--map-only", action="store_true", help="(a) without cell values and per-row counts, with a colorbar instead")
+ap.add_argument("--map-only", action=argparse.BooleanOptionalAction, default=True, help="(a) without cell values and per-row counts, with a colorbar instead (paper figure; --no-map-only prints the values)")
 ap.add_argument("--row-table", default=str(P.figures_out / "HF_v2_combined_rows.md"), help="write the per-row statistics of (a) to this path (.md and .tex)")
 ap.add_argument("--few-configs", type=int, default=0, help="high-n rows with fewer configurations are listed below (a) as limited statistics (0 = off; say it in the caption)")
 ap.add_argument("--out", default=str(P.figures_out / "HF_v2_combined.png"))

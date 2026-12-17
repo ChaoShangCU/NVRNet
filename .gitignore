@@ -3,7 +3,7 @@ weights/
 data/
 results/
 checkpoints/
-figures/out/
+figures/out*/
 inference/example/output/
 *.pt
 *.pth
