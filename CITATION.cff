@@ -4,10 +4,14 @@ title: "NVRNet: code for 'Fast Single Nitrogen-Vacancy Center Ramsey Characteriz
 type: software
 license: MIT
 version: 1.0.0
-# TODO before release: authors (order as in the paper), repository URL, release date, Zenodo DOI, article DOI / volume
+# TODO before release: release date, Zenodo DOI, article DOI / volume
 authors:
-  - family-names: "TODO"
-    given-names: "TODO"
+  - family-names: "Shang"
+    given-names: "Chao"
+    affiliation: "School of Applied and Engineering Physics, Cornell University"
+  - family-names: "Fuchs"
+    given-names: "Gregory D."
+    affiliation: "School of Applied and Engineering Physics, Cornell University"
 repository-code: "https://github.com/ChaoShangCU/NVRNet"
 date-released: "2026-12-31"
 keywords:
@@ -20,8 +24,12 @@ preferred-citation:
   type: article
   title: "Fast Single Nitrogen-Vacancy Center Ramsey Characterization using a Physics-Informed Neural Network"
   authors:
-    - family-names: "TODO"
-      given-names: "TODO"
+    - family-names: "Shang"
+      given-names: "Chao"
+      affiliation: "School of Applied and Engineering Physics, Cornell University"
+    - family-names: "Fuchs"
+      given-names: "Gregory D."
+      affiliation: "School of Applied and Engineering Physics, Cornell University"
   journal: "Physical Review Applied"
   year: 2026
   doi: "TODO"
