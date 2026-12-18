@@ -313,12 +313,14 @@ All paths are set in `config/paths.yaml` and are relative to the repository root
 If you use this code, please cite:
 
 ```bibtex
-@article{nvrnet2026,
-  title   = {Fast Single Nitrogen-Vacancy Center Ramsey Characterization using a Physics-Informed Neural Network},
-  author  = {Shang, Chao and Fuchs, Gregory D.},
-  journal = {Physical Review Applied},
-  year    = {2026},
-  doi     = {TODO}
+@misc{nvrnet2026,
+  title         = {Fast Single Nitrogen-Vacancy Center Ramsey Characterization using a Physics-Informed Neural Network},
+  author        = {Shang, Chao and Fuchs, Gregory D.},
+  year          = {2026},
+  eprint        = {2603.14144},
+  archivePrefix = {arXiv},
+  primaryClass  = {quant-ph},
+  url           = {https://arxiv.org/abs/2603.14144}
 }
 ```
 

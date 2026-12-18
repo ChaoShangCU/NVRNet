@@ -5,7 +5,7 @@ type: software
 license: MIT
 version: 1.0.0
 doi: "10.5281/zenodo.25395925"
-# TODO after publication: article DOI / volume
+# TODO after journal publication: switch preferred-citation to the journal article (DOI, volume)
 authors:
   - family-names: "Shang"
     given-names: "Chao"
@@ -31,5 +31,9 @@ preferred-citation:
     - family-names: "Fuchs"
       given-names: "Gregory D."
       affiliation: "School of Applied and Engineering Physics, Cornell University"
-  journal: "Physical Review Applied"
+  journal: "arXiv preprint"
   year: 2026
+  url: "https://arxiv.org/abs/2603.14144"
+  identifiers:
+    - type: other
+      value: "arXiv:2603.14144"
