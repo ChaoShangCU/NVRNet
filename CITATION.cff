@@ -4,7 +4,7 @@ title: "NVRNet: code for 'Fast Single Nitrogen-Vacancy Center Ramsey Characteriz
 type: software
 license: MIT
 version: 1.0.0
-# TODO before release: release date, Zenodo DOI, article DOI / volume
+# TODO after publication: article DOI / volume
 authors:
   - family-names: "Shang"
     given-names: "Chao"
@@ -13,7 +13,7 @@ authors:
     given-names: "Gregory D."
     affiliation: "School of Applied and Engineering Physics, Cornell University"
 repository-code: "https://github.com/ChaoShangCU/NVRNet"
-date-released: "2026-12-31"
+date-released: "2026-12-18"
 keywords:
   - nitrogen-vacancy center
   - Ramsey
@@ -32,4 +32,3 @@ preferred-citation:
       affiliation: "School of Applied and Engineering Physics, Cornell University"
   journal: "Physical Review Applied"
   year: 2026
-  doi: "TODO"
