@@ -8,7 +8,7 @@ version: 1.0.0
 authors:
   - family-names: "TODO"
     given-names: "TODO"
-repository-code: "https://github.com/OWNER/NVRNet"
+repository-code: "https://github.com/ChaoShangCU/NVRNet"
 date-released: "2026-12-31"
 keywords:
   - nitrogen-vacancy center

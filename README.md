@@ -77,7 +77,7 @@ hyperfine values.</sub></p>
 ## Installation
 
 ```bash
-git clone https://github.com/OWNER/NVRNet.git
+git clone https://github.com/ChaoShangCU/NVRNet.git
 cd NVRNet
 conda env create -f environment.yml        # Python 3.12, numpy 1.26.4, scipy 1.17.1, matplotlib 3.11.2,
 conda activate nvrnet                      # scikit-learn 1.9.1, pyyaml 6.0.3, torch 2.14.1 (versions pinned)
