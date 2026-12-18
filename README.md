@@ -7,7 +7,7 @@
 Denoise a few-sweep Ramsey trace of a single nitrogen-vacancy center, then read off its proximal ¹³C hyperfine
 couplings, T₂\* and PL level.
 
-[![Paper](https://img.shields.io/badge/paper-TODO-b31b1b.svg)](#citation)
+[![arXiv](https://img.shields.io/badge/arXiv-2603.14144-b31b1b.svg)](https://arxiv.org/abs/2603.14144)
 [![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25395925.svg)](https://doi.org/10.5281/zenodo.25395925)
 [![Data](https://img.shields.io/badge/data-Zenodo-1682D4.svg)](#data-and-weights)
 [![Weights](https://img.shields.io/badge/weights-GitHub%20Release-2ea44f.svg)](#data-and-weights)
