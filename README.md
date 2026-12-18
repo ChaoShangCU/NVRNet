@@ -8,6 +8,7 @@ Denoise a few-sweep Ramsey trace of a single nitrogen-vacancy center, then read 
 couplings, T₂\* and PL level.
 
 [![Paper](https://img.shields.io/badge/paper-TODO-b31b1b.svg)](#citation)
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25395925.svg)](https://doi.org/10.5281/zenodo.25395925)
 [![Data](https://img.shields.io/badge/data-Zenodo-1682D4.svg)](#data-and-weights)
 [![Weights](https://img.shields.io/badge/weights-GitHub%20Release-2ea44f.svg)](#data-and-weights)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
@@ -314,12 +315,15 @@ If you use this code, please cite:
 ```bibtex
 @article{nvrnet2026,
   title   = {Fast Single Nitrogen-Vacancy Center Ramsey Characterization using a Physics-Informed Neural Network},
-  author  = {TODO},
-  journal = {TODO},
-  year    = {TODO},
+  author  = {Shang, Chao and Fuchs, Gregory D.},
+  journal = {Physical Review Applied},
+  year    = {2026},
   doi     = {TODO}
 }
 ```
+
+To cite the software itself: [10.5281/zenodo.25395925](https://doi.org/10.5281/zenodo.25395925) (all versions;
+v1.0.0 is [10.5281/zenodo.25395926](https://doi.org/10.5281/zenodo.25395926)).
 
 See also [`CITATION.cff`](CITATION.cff).
 

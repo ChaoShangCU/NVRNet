@@ -4,6 +4,7 @@ title: "NVRNet: code for 'Fast Single Nitrogen-Vacancy Center Ramsey Characteriz
 type: software
 license: MIT
 version: 1.0.0
+doi: "10.5281/zenodo.25395925"
 # TODO after publication: article DOI / volume
 authors:
   - family-names: "Shang"
