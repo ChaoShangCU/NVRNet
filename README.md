@@ -9,7 +9,7 @@ couplings, T₂\* and PL level.
 
 [![arXiv](https://img.shields.io/badge/arXiv-2603.14144-b31b1b.svg)](https://arxiv.org/abs/2603.14144)
 [![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25395925.svg)](https://doi.org/10.5281/zenodo.25395925)
-[![Data](https://img.shields.io/badge/data-Zenodo-1682D4.svg)](#data-and-weights)
+[![Data DOI](https://img.shields.io/badge/data-10.5281%2Fzenodo.25396132-1682D4.svg)](https://doi.org/10.5281/zenodo.25396132)
 [![Weights](https://img.shields.io/badge/weights-GitHub%20Release-2ea44f.svg)](#data-and-weights)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB.svg?logo=python&logoColor=white)
@@ -263,7 +263,7 @@ checkpoint directory wherever a weight is expected (for example `--weights check
 | `predictor_b50_ft.pt` | hyperfine predictor, label band 50 kHz – 3 MHz |
 | `SHA256SUMS` | checksums |
 
-### 📦 Data: Zenodo [`10.5281/zenodo.TODO`](https://doi.org/10.5281/zenodo.TODO) (17.3 GB in total)
+### 📦 Data: Zenodo [`10.5281/zenodo.25396132`](https://doi.org/10.5281/zenodo.25396132) (17.3 GB in total)
 
 `bash scripts/download_data.sh <item> [<item> ...]` (or `all`) fetches and unpacks each item.
 

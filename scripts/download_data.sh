@@ -7,7 +7,7 @@
 # NVRNET_DATA_URL overrides the source (e.g. file:///path/to/zenodo_upload).
 set -euo pipefail
 cd "$(dirname "$0")/.."
-BASE="${NVRNET_DATA_URL:-https://zenodo.org/records/RECORD_ID/files}"                   # TODO: fill in the Zenodo record id
+BASE="${NVRNET_DATA_URL:-https://zenodo.org/records/25396132/files}"
 SETS="experiment results data_v2_5k data_v2_5k_fix data_v2_train_highn data_v2_test_highn_b50"
 [ $# -eq 0 ] && { echo "usage: $0 experiment|results|<dataset>|all ..."; echo "datasets: $SETS"; exit 2; }
 [ "$1" = all ] && set -- $SETS
